@@ -254,6 +254,40 @@
       },
       "references": [],
       "notes": ""
+    },
+    {
+      "name": "XML (UTF-8 BOM) xmlBomFile",
+      "extension": ".xml",
+      "category": "configuration",
+      "signatures": [
+        { "offset": 0, "bytes": "EF BB BF 3C 3F 78 6D 6C" }
+      ],
+      "confidence": "high",
+      "priority": 110,
+      "descriptions": {
+        "ja": "UTF-8 BOM付きのXML宣言で始まるXMLファイル。",
+        "en": "XML file starting with a UTF-8 BOM and XML declaration.",
+        "zh": "以带 UTF-8 BOM 的 XML 声明开头的 XML 文件。"
+      },
+      "references": [],
+      "notes": ""
+    },
+    {
+      "name": "XML xmlFile",
+      "extension": ".xml",
+      "category": "configuration",
+      "signatures": [
+        { "offset": 0, "bytes": "3C 3F 78 6D 6C" }
+      ],
+      "confidence": "medium",
+      "priority": 100,
+      "descriptions": {
+        "ja": "BOMなしのXML宣言（<?xml）で始まるXMLファイル。XML宣言を省略したファイルは判別できない場合がある。",
+        "en": "XML file starting with a BOM-less XML declaration (<?xml). Files omitting the XML declaration may not be detected.",
+        "zh": "以无 BOM 的 XML 声明（<?xml）开头的 XML 文件。省略 XML 声明的文件可能无法识别。"
+      },
+      "references": [],
+      "notes": ""
     }
   ]
 }
