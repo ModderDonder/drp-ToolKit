@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "formats": [
+    {
+      "name": "NTP3 nutFile",
+      "extension": ".nut",
+      "category": "model",
+      "signatures": [
+        { "offset": 0, "bytes": "4E 54 50 33" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "Namco Universal Textureテクスチャファイル。SmashForgeで閲覧可能。",
+        "en": "Namco Universal Texture file. Viewable in SmashForge.",
+        "zh": "Namco Universal Texture 纹理文件，可在 SmashForge 中查看。"
+      },
+      "references": [],
+      "notes": ""
+    },
+    {
+      "name": "NDP3 nudFile",
+      "extension": ".nud",
+      "category": "model",
+      "signatures": [
+        { "offset": 0, "bytes": "4E 44 50 33" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "Namco Universal Dataファイル。メッシュなどの3Dデータを格納する。SmashForgeで閲覧可能。",
+        "en": "Namco Universal Data file. Stores 3D data such as meshes. Viewable in SmashForge.",
+        "zh": "Namco Universal Data 文件，用于存储网格等 3D 数据，可在 SmashForge 中查看。"
+      },
+      "references": [
+        "https://github.com/Ploaj/StudioSB"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "NUF nufFile",
+      "extension": ".nuf",
+      "category": "archive",
+      "signatures": [
+        { "offset": 0, "bytes": "4E 55 46 00" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "Namco Font Descriptorデータ。通常は.nutファイルと併用される。",
+        "en": "Namco Font Descriptor data. Typically used alongside a .nut file.",
+        "zh": "Namco Font Descriptor 数据，通常与 .nut 文件配合使用。"
+      },
+      "references": [],
+      "notes": ""
+    },
+    {
+      "name": "LMB lmFile",
+      "extension": ".lm",
+      "category": "animation",
+      "signatures": [
+        { "offset": 0, "bytes": "4C 4D 42 00" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "Lumen UIファイル。Adobe Flash（SWF）由来の2DアニメーションやUIレイアウトをゲームエンジン向けに最適化した形式。SmashForgeで閲覧可能。",
+        "en": "Lumen UI file. Format for 2D animations and UI layouts converted from Adobe Flash (SWF) for game engines. Viewable in SmashForge.",
+        "zh": "Lumen UI 文件。面向游戏引擎转换自 Adobe Flash（SWF）的 2D 动画与 UI 布局格式，可在 SmashForge 中查看。"
+      },
+      "references": [],
+      "notes": ""
+    },
+    {
+      "name": "Gfx2 gshFile",
+      "extension": ".gsh",
+      "category": "shader",
+      "signatures": [
+        { "offset": 0, "bytes": "47 66 78 32" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "Wii UのGX2向けシェーダーファイル。GLSLからの変換ツールが存在する。",
+        "en": "Shader file for Wii U GX2. Conversion tools from GLSL exist.",
+        "zh": "面向 Wii U GX2 的着色器文件，存在用于从 GLSL 转换的工具。"
+      },
+      "references": [
+        "https://github.com/Exzap/CafeGLSL",
+        "https://github.com/rust-wiiu/gfx2"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "NSP3 nshFile",
+      "extension": ".nsh",
+      "category": "unknown",
+      "signatures": [
+        { "offset": 0, "bytes": "4E 53 50 33" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "不明なファイル形式。公開されている仕様や情報は確認されていない。",
+        "en": "Unknown file format. No public specifications or documentation confirmed.",
+        "zh": "未知文件格式，尚未确认公开的规范或说明。"
+      },
+      "references": [],
+      "notes": ""
+    },
+    {
+      "name": "NUS3 BANK nus3bankFile",
+      "extension": ".nus3bank",
+      "category": "audio",
+      "signatures": [
+        { "offset": 0, "bytes": "4E 55 53 33" },
+        { "offset": 8, "bytes": "42 41 4E 4B" }
+      ],
+      "confidence": "high",
+      "priority": 110,
+      "descriptions": {
+        "ja": "Namco Universal Sound 3 Bankファイル。BGM、効果音、ボイスおよび音量などのメタデータを格納する。NUS3BANK-Editor等で抽出可能。",
+        "en": "Namco Universal Sound 3 Bank file. Stores BGM, sound effects, voice data, and metadata such as volume. Extractable with tools such as NUS3BANK-Editor.",
+        "zh": "Namco Universal Sound 3 Bank 文件。存储背景音乐、音效、语音及音量等元数据，可使用 NUS3BANK-Editor 等工具导出。"
+      },
+      "references": [
+        "https://github.com/DanSyor/NUS3BANK-Editor",
+        "https://xyle-official.com/2020/04/19/make-nus3bank/",
+        "https://github.com/Pacil142857/nus3bank-volume-GUI"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "NUS3 CNF nus3confFile",
+      "extension": ".nus3conf",
+      "category": "configuration",
+      "signatures": [
+        { "offset": 0, "bytes": "4E 55 53 33" },
+        { "offset": 8, "bytes": "43 4E 46 20" }
+      ],
+      "confidence": "high",
+      "priority": 110,
+      "descriptions": {
+        "ja": "Namco Universal Sound 3 Configurationファイル。.nus3bankと対になり音量バランスなどの設定を保持する。汎用エディタの対応状況は未確認。",
+        "en": "Namco Universal Sound 3 Configuration file. Paired with .nus3bank to hold settings such as volume balance. General editor support is unconfirmed.",
+        "zh": "Namco Universal Sound 3 Configuration 文件。与 .nus3bank 配对，保存音量平衡等设置，通用编辑器支持情况未确认。"
+      },
+      "references": [
+        "https://preview.maximumtune.org/ja/file-formats/"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "SARC bfmaFile",
+      "extension": ".bfma",
+      "category": "archive",
+      "signatures": [
+        { "offset": 0, "bytes": "53 41 52 43" }
+      ],
+      "confidence": "medium",
+      "priority": 100,
+      "descriptions": {
+        "ja": "Wii Uの電子説明書アーカイブ。拡張子は.bfmaだが内部構造はSARC（.arc）。",
+        "en": "Wii U electronic manual archive. Uses the .bfma extension with an internal SARC (.arc) structure.",
+        "zh": "Wii U 电子说明书归档文件，扩展名为 .bfma，内部为 SARC（.arc）结构。"
+      },
+      "references": [
+        "https://gbatemp.net/threads/bfma-e-manuals-documented.685533/",
+        "https://gbatemp.net/threads/is-there-a-way-to-edit-the-bfma-manual-files.460790/"
+      ],
+      "notes": ""
+    },
+    {
+      "name": "PNG pngFile",
+      "extension": ".png",
+      "category": "image",
+      "signatures": [
+        { "offset": 0, "bytes": "89 50 4E 47 0D 0A 1A 0A" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "PNG画像ファイル。",
+        "en": "PNG image file.",
+        "zh": "PNG 图像文件。"
+      },
+      "references": [],
+      "notes": ""
+    },
+    {
+      "name": "JPEG jpgFile",
+      "extension": ".jpg",
+      "category": "image",
+      "signatures": [
+        { "offset": 0, "bytes": "FF D8 FF" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "JPEG画像ファイル。",
+        "en": "JPEG image file.",
+        "zh": "JPEG 图像文件。"
+      },
+      "references": [],
+      "notes": ""
+    },
+    {
+      "name": "GIF gifFile",
+      "extension": ".gif",
+      "category": "image",
+      "signatures": [
+        { "offset": 0, "bytes": "47 49 46 38" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "GIF画像ファイル。",
+        "en": "GIF image file.",
+        "zh": "GIF 图像文件。"
+      },
+      "references": [],
+      "notes": ""
+    },
+    {
+      "name": "ELF elfFile",
+      "extension": ".elf",
+      "category": "executable",
+      "signatures": [
+        { "offset": 0, "bytes": "7F 45 4C 46" }
+      ],
+      "confidence": "high",
+      "priority": 100,
+      "descriptions": {
+        "ja": "実行可能ファイル。署名のみでは.rpl/.rpxと判別できず同一扱いとなる。",
+        "en": "Executable file. Indistinguishable from .rpl and .rpx by signature alone and treated as the same format.",
+        "zh": "可执行文件。仅凭签名无法与 .rpl/.rpx 区分，会被视为同一格式。"
+      },
+      "references": [],
+      "notes": ""
+    },
+    {
+      "name": "H.264 Annex B h264File",
+      "extension": ".h264",
+      "category": "video",
+      "signatures": [
+        { "offset": 0, "bytes": "00 00 00 01 67" }
+      ],
+      "confidence": "medium",
+      "priority": 100,
+      "descriptions": {
+        "ja": "H.264ビデオストリームファイル。VLC media player等で再生可能。",
+        "en": "H.264 video stream file. Playable in VLC media player and similar tools.",
+        "zh": "H.264 视频流文件，可使用 VLC media player 等播放。"
+      },
+      "references": [],
+      "notes": ""
+    }
+  ]
+}
