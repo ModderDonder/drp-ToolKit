@@ -174,4 +174,4 @@ The software is provided "AS IS", without warranties of any kind. Use it at your
 
 ## License
 
-No license has been specified. All rights not expressly granted remain reserved.
+MIT License
